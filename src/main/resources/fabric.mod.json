@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothmotionblur",
+  "version": "${version}",
+  "name": "SmoothMotion Blur",
+  "description": "Lightweight camera-motion temporal blur for Minecraft 1.21.11.",
+  "authors": ["forel6017-glitch"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.smoothmotion.SmoothMotionBlurClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.0"
+  },
+  "suggests": {
+    "sodium": ">=0.8.1"
+  }
+}
